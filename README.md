@@ -25,10 +25,10 @@
 ## 🛠️ Tech Stack  
 
 
-- **Web Dev:** HTML, CSS, JavaScript, Node.js, Express.js, React  
-- **Database:** MongoDB | MySQL | Firebase  
-- **DevOps & Cloud:** Docker 🐳 | Kubernetes ☸️ | GitHub Actions | Jenkins | Azure | GCP | AWS  
-- **ML/AI Tools:** TensorFlow | PyTorch | Pandas | NumPy  
+- **Web Dev:** HTML, CSS, JavaScript, Node.js, Express.js, React, Next.js  
+- **Database:** MongoDB | MySQL | Firebase | DynamoDB
+- **DevOps & Cloud:** Docker 🐳 | Kubernetes ☸️ | GitHub Actions | Jenkins | Azure | AWS | Ansible | Terraform | Grafana & Prometheus
+- **ML/AI Tools:** TensorFlow | PyTorch | Pandas | NumPy | DataScience
 
 ---
 <!--
